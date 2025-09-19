@@ -1,0 +1,12 @@
+<odoo>
+    <record id="cron_notify_expired_passwords" model="ir.cron">
+        <field name="name">Notify Expired Passwords</field>
+        <field name="model_id" ref="employee_passwords.model_employee_password"/>
+        <field name="state">code</field>
+        <field name="code">model._notify_expired_passwords()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="numbercall">-1</field>
+        <field name="active">True</field>
+    </record>
+</odoo>
